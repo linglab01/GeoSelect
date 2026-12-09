@@ -1,0 +1,96 @@
+{
+  "n_way": 2,
+  "k_shot": 5,
+  "folds": {
+    "S0": {
+      "seed": 52001,
+      "test_classes": [
+        10,
+        6,
+        7,
+        19,
+        3,
+        13,
+        12,
+        5,
+        14,
+        2
+      ],
+      "episodes_per_pair": 100,
+      "episode_count": 4500,
+      "class_pair_count": 45,
+      "geometry_config": {
+        "canonical_config_sha256": "c07a13f41e0549b0502a2f0ac386e465563ee0767ba8abe041864ec8d85bf4fd",
+        "selected_alpha_g": 0.25,
+        "selected_alpha_s": 0.0,
+        "selected_beta": 0.5,
+        "source_config_sha256": "f38a0effc488fb33a13e5f3a20364345a9d91997e0134f6a53e9a86629187028"
+      },
+      "mmfss_checkpoint_sha256": "ce19e416676a2ac9b98057329afad1795ab36d6f5788b315911a793691e84250",
+      "class_names_sha256": "00c373f4e6e9f5479df643de0cb4837c9b553a2222a270f537f4e3df628c8623",
+      "episode_bank_manifest_sha256": "9d35c5ccf2d77219eae8b00bfb944bac2123f26ba31bbacdd75a122d37ed19ee",
+      "canonical_function_sha256": {
+        "apply_frozen_gusr": "bb6be3bc7c5d66f8f92947776245c65e28d6bad5593faecc583e9fe0c5f2b643",
+        "frozen_gusr_gate": "772388b907a74c1ac105eec4772f23568aade23e6f9e68bd961c03345776d91f",
+        "geometry": "0d072866ae92494bc4613b7612197342ea049c21ab7c565bc857d98dd2ef68ea",
+        "geometry_inputs": "adb0959bf329f2495783adc01632773969c3eedfc0d50ec216d74f12d9f98ae7",
+        "refine_cloud": "d70de168d489ca4880a9d63b4548b604d625336ec9f1b3a7ac24f666522da901",
+        "region_structures": "a4b7d029ac458abb89ecc80e4a0880b722ad78faf680ae0070b9033c64e44924"
+      },
+      "A0_mIoU": 0.6946342243060194,
+      "A2_mIoU": 0.7086421944872142,
+      "A3_mIoU": 0.7109265386492296,
+      "gusr": {
+        "comparison": "score >= threshold",
+        "disagreement_required": true,
+        "score": "G_entropy_minus_S_entropy",
+        "threshold": 0.5264238119125366
+      }
+    },
+    "S1": {
+      "seed": 52001,
+      "test_classes": [
+        20,
+        18,
+        17,
+        16,
+        9,
+        8,
+        4,
+        11,
+        1,
+        15
+      ],
+      "episodes_per_pair": 100,
+      "episode_count": 4500,
+      "class_pair_count": 45,
+      "geometry_config": {
+        "canonical_config_sha256": "c07a13f41e0549b0502a2f0ac386e465563ee0767ba8abe041864ec8d85bf4fd",
+        "selected_alpha_g": 0.25,
+        "selected_alpha_s": 0.0,
+        "selected_beta": 0.5,
+        "source_config_sha256": "f38a0effc488fb33a13e5f3a20364345a9d91997e0134f6a53e9a86629187028"
+      },
+      "mmfss_checkpoint_sha256": "0c1c71cf8e672f6362a5ad05d7a3e4281b5e2017832d597590e61b9f70336b35",
+      "class_names_sha256": "00c373f4e6e9f5479df643de0cb4837c9b553a2222a270f537f4e3df628c8623",
+      "episode_bank_manifest_sha256": "6238309ce5ee90065d43699b3a7e57f9e17a4e7527aa8e5d9d6e29232deedfc0",
+      "canonical_function_sha256": {
+        "apply_frozen_gusr": "bb6be3bc7c5d66f8f92947776245c65e28d6bad5593faecc583e9fe0c5f2b643",
+        "frozen_gusr_gate": "772388b907a74c1ac105eec4772f23568aade23e6f9e68bd961c03345776d91f",
+        "geometry": "0d072866ae92494bc4613b7612197342ea049c21ab7c565bc857d98dd2ef68ea",
+        "geometry_inputs": "adb0959bf329f2495783adc01632773969c3eedfc0d50ec216d74f12d9f98ae7",
+        "refine_cloud": "d70de168d489ca4880a9d63b4548b604d625336ec9f1b3a7ac24f666522da901",
+        "region_structures": "a4b7d029ac458abb89ecc80e4a0880b722ad78faf680ae0070b9033c64e44924"
+      },
+      "A0_mIoU": 0.7203309771785567,
+      "A2_mIoU": 0.7335157043727466,
+      "A3_mIoU": 0.7345683954874229,
+      "gusr": {
+        "comparison": "score >= threshold",
+        "disagreement_required": true,
+        "score": "G_entropy_minus_S_entropy",
+        "threshold": 0.5264238119125366
+      }
+    }
+  }
+}
