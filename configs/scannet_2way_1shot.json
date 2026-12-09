@@ -1,0 +1,118 @@
+{
+  "n_way": 2,
+  "k_shot": 1,
+  "folds": {
+    "S0": {
+      "seed": 52001,
+      "test_classes": [
+        10,
+        6,
+        7,
+        19,
+        3,
+        13,
+        12,
+        5,
+        14,
+        2
+      ],
+      "episodes_per_pair": 100,
+      "episode_count": 4500,
+      "class_pair_count": 45,
+      "geometry_config": {
+        "candidate_knn": 32,
+        "canonical_config_sha256": "c07a13f41e0549b0502a2f0ac386e465563ee0767ba8abe041864ec8d85bf4fd",
+        "graph_scope": "per_query_cloud",
+        "max_iter": 20,
+        "normal_epsilon": 1e-12,
+        "normal_scales": [
+          8,
+          16,
+          32
+        ],
+        "output_neighbors": 8,
+        "relative_tolerance": 1e-06,
+        "selected_alpha_g": 0.25,
+        "selected_alpha_s": 0.0,
+        "selected_beta": 0.5,
+        "source_config_sha256": "f38a0effc488fb33a13e5f3a20364345a9d91997e0134f6a53e9a86629187028",
+        "unary": "negative_native_logits"
+      },
+      "checkpoint_sha256": "53251cc5e8967debf1b4eccea6a6f4c418c6f392f343cf8c657e228b6df5214b",
+      "semantic_checkpoint_sha256": "2b73a4b5a82a7985a248480676a512bf86a3686cbeaae4a86fddfd109cfeefdb",
+      "CLIP_sha256": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af",
+      "class_names_sha256": "00c373f4e6e9f5479df643de0cb4837c9b553a2222a270f537f4e3df628c8623",
+      "bank_inventory_sha256": "2a07c16bc261b9d9fd22983869f29dd56313566ee615096c8881a3e98b36a4d1",
+      "A0_miou": 0.6869447522949466,
+      "A2_miou": 0.7049463079385159,
+      "A3_miou": 0.7083345539848247,
+      "gusr": {
+        "score": "G_entropy_minus_S_entropy",
+        "threshold": 0.5264238119125366,
+        "threshold_comparison": ">=",
+        "disagreement_required": true
+      },
+      "semantic_checkpoint_source": {
+        "checkpoint_filename": "sc0_2w1s.pth",
+        "source": "official MM-FSS model zoo",
+        "source_url": "https://drive.google.com/drive/u/1/folders/1rgLyb1Q6VoxgyQj_Eqfn4g-dcEeY-KYZ"
+      }
+    },
+    "S1": {
+      "seed": 52001,
+      "test_classes": [
+        20,
+        18,
+        17,
+        16,
+        9,
+        8,
+        4,
+        11,
+        1,
+        15
+      ],
+      "episodes_per_pair": 100,
+      "episode_count": 4500,
+      "class_pair_count": 45,
+      "geometry_config": {
+        "candidate_knn": 32,
+        "canonical_config_sha256": "c07a13f41e0549b0502a2f0ac386e465563ee0767ba8abe041864ec8d85bf4fd",
+        "graph_scope": "per_query_cloud",
+        "max_iter": 20,
+        "normal_epsilon": 1e-12,
+        "normal_scales": [
+          8,
+          16,
+          32
+        ],
+        "output_neighbors": 8,
+        "relative_tolerance": 1e-06,
+        "selected_alpha_g": 0.25,
+        "selected_alpha_s": 0.0,
+        "selected_beta": 0.5,
+        "source_config_sha256": "f38a0effc488fb33a13e5f3a20364345a9d91997e0134f6a53e9a86629187028",
+        "unary": "negative_native_logits"
+      },
+      "checkpoint_sha256": "26e178ef54eaf031871e67be03215d149cfa72033f25b512366e895a6b220c6c",
+      "semantic_checkpoint_sha256": "1d4e1b9ac6db36330ffd2c10aa20513247e9965e4c07c168850e36f1dd50bb8d",
+      "CLIP_sha256": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af",
+      "class_names_sha256": "00c373f4e6e9f5479df643de0cb4837c9b553a2222a270f537f4e3df628c8623",
+      "bank_inventory_sha256": "ccfc79f0f57523e4a8320c6189ef4bf9b446da205f62e802983a3136406c4d95",
+      "A0_miou": 0.7028795170634756,
+      "A2_miou": 0.7187937507199714,
+      "A3_miou": 0.7199829121067489,
+      "gusr": {
+        "score": "G_entropy_minus_S_entropy",
+        "threshold": 0.5264238119125366,
+        "threshold_comparison": ">=",
+        "disagreement_required": true
+      },
+      "semantic_checkpoint_source": {
+        "checkpoint_filename": "sc1_2w1s.pth",
+        "source": "official MM-FSS model zoo",
+        "source_url": "https://drive.google.com/drive/u/1/folders/1y_OVENsKy5RbeJ77CuwdJKXMbO_ZdtBx"
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "python": "3.8.20 | packaged by conda-forge | (default, Sep 30 2024, 17:52:49) \n[GCC 13.3.0]",
+  "torch": "1.13.1+cu117",
+  "cuda": "11.7",
+  "numpy": "1.24.4",
+  "cudnn_benchmark": false,
+  "cudnn_deterministic": true,
+  "deterministic_algorithms": true
+}
